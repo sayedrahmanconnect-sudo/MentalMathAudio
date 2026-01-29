@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Mental Math Audio</string>
+    <string name="start_game">Start</string>
+    <string name="replay">Replay</string>
+    <string name="submit">Submit</string>
+    <string name="correct">Correct!</string>
+    <string name="wrong">Wrong!</string>
+    <string name="score_format">Score: %d</string>
+</resources>

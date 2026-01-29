@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#FF6200EE"
+        android:pathData="M12,2A10,10,0,1,0,22,12,10,10,0,0,0,12,2Z"/>
+        
+    <!-- Brain/Circuit Outline -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M16,7a3,3,0,0,0-2.8,2h-2.4A3,3,0,0,0,8,7a3,3,0,0,0-3,3,3,3,0,0,0,3,3v2A3,3,0,0,0,5,17a3,3,0,0,0,3,3,3,3,0,0,0,3-3h2A3,3,0,0,0,16,17a3,3,0,0,0,3-3,3,3,0,0,0-3-3V9A3,3,0,0,0,16,7Zm0,10a1,1,0,0,1,0-2h0v2Zm-5,0H9v-2h2Zm-3,0a1,1,0,0,1,0-2h0v2Zm3-6H9V9h2Zm5,0a1,1,0,0,1,0,2h0V11Z"/>
+        
+    <!-- Math Symbols overlay -->
+    <path
+        android:fillColor="#FF03DAC5"
+        android:pathData="M12,12 M7,10h1v1H7v-1m8,4h1v1h-1v-1m-4,2h2v-0.5h-2v0.5"/>
+</vector>
